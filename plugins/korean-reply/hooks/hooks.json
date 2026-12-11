@@ -1,0 +1,17 @@
+{
+  "description": "턴이 끝날 때 마지막 답이 한국어가 아니면 한 번 되돌려 한국어로 다시 쓰게 한다(Stop). 짧은 답이나 판정이 애매한 답은 통과시키고, KOREAN_GUARD_OFF=1 이면 아무것도 하지 않는다.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bun",
+            "args": ["run", "${CLAUDE_PLUGIN_ROOT}/hooks/korean-reply.ts"],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
