@@ -14,6 +14,14 @@ MIT 라이선스라 누구나 참고하거나 가져다 써도 됩니다. 다만
 | [`doc-writing`](./skills/doc-writing) | 사람이 읽을 문서와 긴 답변의 구조와 서식을 정합니다. 요지를 앞에 두고 문단·목록·표·제목을 내용에 맞춰 고르되, 회의록이나 파일 목록처럼 원래 형태가 나은 경우는 그대로 둡니다. 문장 다듬기는 korean-writing 스킬에 맡깁니다. |
 | [`splitting-prs`](./skills/splitting-prs) | 변경을 PR 몇 개로 낼지 판단합니다. 의존하는 조각은 `gh stack` 으로 쌓고, 독립이면 따로 엽니다. 스택 PR 을 다루며 실제로 밟은 함정도 담았습니다. |
 
+## 훅 플러그인
+
+| 플러그인 | 하는 일 |
+|:--|:--|
+| [`korean-reply`](./plugins/korean-reply) | 턴이 끝날 때 마지막 답이 한국어가 아니면 한 번 되돌려 한국어로 다시 쓰게 합니다. 코드·경로는 빼고 세며, 짧거나 애매한 답은 통과시킵니다. |
+
+훅은 Claude Code 플러그인으로만 받을 수 있습니다. Bun `>=1.3`이 필요합니다.
+
 ## 설치
 
 ```bash
@@ -30,6 +38,7 @@ Claude Code 에서는 플러그인 마켓플레이스로도 받을 수 있습니
 claude plugin marketplace add minjun0219/skills
 claude plugin install korean-writing@minjun-skills
 claude plugin install splitting-prs@minjun-skills
+claude plugin install korean-reply@minjun-skills
 ```
 
 `splitting-prs` 로 스택 PR 을 다루려면 공식 `gh-stack` 스킬과 CLI 확장도 함께 둡니다.

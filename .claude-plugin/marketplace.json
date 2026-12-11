@@ -27,6 +27,11 @@
       "skills": [
         "./skills/splitting-prs"
       ]
+    },
+    {
+      "name": "korean-reply",
+      "description": "턴이 끝날 때 마지막 답이 한국어가 아니면 한 번 되돌려 한국어로 다시 쓰게 한다(Stop 훅). 짧거나 판정이 애매한 답은 통과시킨다.",
+      "source": "./plugins/korean-reply"
     }
   ]
 }
