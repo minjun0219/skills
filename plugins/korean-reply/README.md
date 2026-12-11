@@ -78,4 +78,3 @@ claude plugin uninstall korean-reply@minjun-skills
 
 - 서브에이전트의 답(`SubagentStop`): 서브에이전트의 답은 부른 에이전트가 읽으므로 보지 않습니다
 - 한국어가 아닌 다른 언어로 답하게 하기
-- 훅이 실행되지 않는 호스트(Codex·ChatGPT 데스크톱 앱): 그 marketplace에는 싣지 않습니다

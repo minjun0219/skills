@@ -37,7 +37,5 @@
 
 ### Do not
 
-- Codex·ChatGPT 쪽 marketplace(`.agents/plugins/marketplace.json`)와 Codex 사이드카(`.codex-plugin/`)를 두지
-  않는다. 그 표면에서는 훅이 실행되지 않는다.
 - runtime dependency를 들이지 않는다. 그래서 플러그인 `package.json`이 없다.
 - 판정에 모델이나 네트워크를 부르지 않는다. 이 훅은 턴이 끝날 때마다 실행된다.
